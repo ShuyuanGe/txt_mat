@@ -1,0 +1,5 @@
+add_executable(batch_mat_input batch_mat_input.cpp)
+target_link_libraries(batch_mat_input txt_mat)
+
+add_executable(batch_mat_output batch_mat_output.cpp)
+target_link_libraries(batch_mat_output txt_mat)
